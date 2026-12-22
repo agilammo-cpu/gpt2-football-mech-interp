@@ -16,16 +16,16 @@ A self-initiated mechanistic interpretability mini-project investigating how **G
 
 ## Visualizations
 ### 1. Logit Lens Probability Trajectory
-![Logit Lens Comparison](logit_lens_comparison.png)
+![Logit Lens Comparison](1logit_lens_comparison.png)
 
 ### 2. Logit Lens Heatmap (Layer × Token)
-![Logit Lens Heatmap](heatmap_messi.png)
+![Logit Lens Heatmap](2heatmap_messi.png)
 
 ### 3. Attention Head Extraction
-![Attention Analysis](attention_analysis.png)
+![Attention Analysis](3attention_analysis.png)
 
 ### 4. Causal Intervention (Activation Patching)
-![Activation Patching](activation_patching.png)
+![Activation Patching](4activation_patching.png)
 
 ## Tech Stack
 Python, PyTorch, HuggingFace `transformers`, NumPy, Pandas, Matplotlib, Seaborn.
